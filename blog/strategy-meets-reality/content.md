@@ -1,5 +1,5 @@
 # Strategy Sets the Direction. Reality Draws the Map
-Tags: AI, Project Management
+Tags: AI, Management
 Series: Surabhi's Slate
 Card: linkedin.jpg
 Date: 2026-08-11

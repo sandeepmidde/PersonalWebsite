@@ -26,7 +26,7 @@
   {
     "key": "lab",
     "name": "Build Logs",
-    "kind": "Product Case Studies",
+    "kind": "Case Studies & Playbooks",
     "stamp": "A Product Build Deep-Dive",
     "crossLabel": "See it shipped in a product",
     "icon": "fa-flask",

@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-  <rect width="400" height="470" rx="18" fill="#FFF7E6" stroke="#1F1147" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 470" font-family="Segoe UI, Helvetica, Arial, sans-serif"><defs><linearGradient id="bgw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3D6"/><stop offset="1" stop-color="#FFE3B0"/></linearGradient><filter id="shw" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1F1147" flood-opacity=".25"/></filter></defs>
+  <rect width="400" height="470" rx="18" fill="url(#bgw)" stroke="#1F1147" stroke-width="4"/>
   <text x="24" y="40" fill="#D97706" font-size="13" font-weight="700" letter-spacing="1.5">INSTRUCTIONS IN FOUR PARTS</text>
   <g font-size="15" font-weight="700" fill="#1F1147">
-    <rect x="24" y="60" width="352" height="86" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
+    <rect filter="url(#shw)" x="24" y="60" width="352" height="86" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
     <circle cx="56" cy="103" r="17" fill="#D97706"/><text x="56" y="109" text-anchor="middle" fill="#FFF7E6">1</text>
     <text x="88" y="96">Role</text>
-    <rect x="24" y="158" width="352" height="86" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
+    <rect filter="url(#shw)" x="24" y="158" width="352" height="86" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
     <circle cx="56" cy="201" r="17" fill="#DB2777"/><text x="56" y="207" text-anchor="middle" fill="#FFF7E6">2</text>
     <text x="88" y="194">Rules</text>
-    <rect x="24" y="256" width="352" height="86" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
+    <rect filter="url(#shw)" x="24" y="256" width="352" height="86" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
     <circle cx="56" cy="299" r="17" fill="#7C3AED"/><text x="56" y="305" text-anchor="middle" fill="#FFF7E6">3</text>
     <text x="88" y="292">When unsure</text>
-    <rect x="24" y="354" width="352" height="92" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
+    <rect filter="url(#shw)" x="24" y="354" width="352" height="92" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
     <circle cx="56" cy="400" r="17" fill="#15803D"/><text x="56" y="406" text-anchor="middle" fill="#FFF7E6">4</text>
     <text x="88" y="392">Examples</text>
   </g>

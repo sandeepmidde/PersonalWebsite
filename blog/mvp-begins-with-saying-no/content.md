@@ -1,5 +1,5 @@
 # Why Every Great MVP Begins With Saying "No"
-Tags: AI, Project Management, Krishna Uvaca
+Tags: AI, Management, Krishna Uvaca
 Series: Surabhi's Slate
 Card: linkedin.jpg
 Date: 2026-07-23

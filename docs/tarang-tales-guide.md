@@ -199,7 +199,10 @@ is reduced.
 - Diagrams explain the **concept in plain words**. Do not label boxes with story metaphors the reader must decode ("Hill overhead" confused readers). A small italic footer line may tie back to the story ("like the hill, only what is needed gets through").
 - No jargon in labels ("what the AI can hold", not "context window").
 - Keep text inside its box. Check at real size on the post page.
-- **Cover:** original comic-style SVG art, 1200×627, thick ink border, a tilted yellow banner with the story name in caps. Render to `cover.png` (1200×627) and `cover.webp` (800×418).
+- **Cover and scene images (Google Gemini, automated).** Run `node scripts/make-cover.mjs <slug> "<scene prompt>" "<NAMEPLATE TEXT>" [--keep]`. It prepends the style profile in `docs/tarang-image-style.md`, calls `gemini-2.5-flash-image` (key in the gitignored `.env`), then `scripts/compose_cover.py` adds the cream nameplate and writes `cover.png` (1200x627) and `cover.webp` (800x418). One image costs about 4 rupees. For an in-post scene use `node scripts/gen-image-gemini.mjs <out.png> "<prompt>" --aspect 16:9`, then save as `scene.webp`.
+- **Scene prompt rules.** Name the characters as human or animal explicitly ("a human prince, not an animal"). Describe the layout in left and right terms. Say what must NOT appear. Check the story facts against the picture before keeping it. Ask for no text, because the model misspells words.
+- **Diagrams (code, no credits).** Hand-written SVG in the style of `docs/diagram-style-example.svg`: warm gradient card (`#FFF3D6` to `#FFE3B0`), soft drop shadow on boxes, numbered red badges, pink-to-red and green gradient boxes, round arrow buttons. All text stays real SVG text. To apply the gradient and shadow to an existing cream card run `python scripts/restyle-diagrams.py` (idempotent). Do not use Gemini for text in diagrams.
+- **Old images stay in git history.** Never delete previous covers or diagrams from the repo. Overwrite in place so history keeps the old version.
 
 ---
 
@@ -253,3 +256,8 @@ relevant section above.
   - Hooks no longer name the concept ("RAG", "language model", "hallucination"). The term first appears in the reveal.
   - Diagram labels were rewritten to drop jargon. Machine, not GPU. AI, not LLM. Turn into numbers, not embed. Cut into pieces, not chunk.
   - Scenes that are not in the source myth are framed as imagination ("Now imagine this"), for example Drona's new technique in Fine-Tuning vs RAG.
+
+- **2026-11-27** Image flow moved to Gemini and code.
+  - All nine Tales covers regenerated with Gemini in the storybook jungle style, with a cream nameplate. Scripts: `make-cover.mjs`, `gen-image-gemini.mjs`, `compose_cover.py`. Style profile in `docs/tarang-image-style.md`.
+  - Cognitive Biases scene is now `scene.webp` from Gemini.
+  - Diagrams restyled in code (gradient card, shadows, numbered badges). Example in `docs/diagram-style-example.svg`, bulk script `scripts/restyle-diagrams.py`.

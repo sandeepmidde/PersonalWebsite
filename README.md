@@ -102,6 +102,12 @@ Design rule: **`/blog` is the only post content you edit.** Everything in
 ├── sitemap.xml              # BUILD OUTPUT, gitignored
 │
 ├── scripts/build-posts.mjs  # Build step: blog/ to posts/ and sitemap.xml
+├── scripts/make-cover.mjs   # Gemini cover: scene prompt to cover.png/webp with nameplate
+├── scripts/gen-image-gemini.mjs  # Gemini image generator (needs GEMINI_API_KEY in .env)
+├── scripts/compose_cover.py # Crops, adds the cream nameplate, writes cover.png/webp
+├── scripts/restyle-diagrams.py   # Warm gradient and shadows on cream SVG diagrams
+├── docs/tarang-image-style.md    # Text style profile sent with every image prompt
+├── docs/diagram-style-example.svg # Reference diagram style
 ├── functions/api/
 │   ├── view.js              # GET/POST /api/view, per-post view counter
 │   └── like.js              # GET/POST /api/like, per-post like counter
@@ -183,8 +189,8 @@ different readers. The nav link stays "Blogs" so visitors know what's behind it.
 - **Two-tier filter.** Tier 1, the format toggle: All, 🌊 Tarang Tales, 📝
   Surabhi's Slate, 🧪 Build Logs. Choosing a channel shows an intro strip
   (blurb, audience, stamp) and changes the address to `/tales/` etc. (Back
-  works). Tier 2, a quieter topic row: All Topics, AI, Project Management,
-  Technical, Governance. The two combine (series AND topic), counts follow the
+  works). Tier 2, a quieter topic row: All Topics, AI, Strategy, Consulting,
+  Marketing, Management, Technical, Governance. The two combine (series AND topic), counts follow the
   chosen format, and empty pairs are disabled. Topics are the post's `Tags:`
   that appear in `TOPICS` in `blog.html`. Other tags (RAG, Learning) only show
   on the post page and drive the cross-links.
@@ -196,7 +202,7 @@ different readers. The nav link stays "Blogs" so visitors know what's behind it.
   |---|---|---|---|
   | Tarang Tales (Mythology & Fables) | `/tales/` | Laymen, children, enthusiasts | A Fable-Framed Breakdown |
   | Surabhi's Slate (Notebook Scribbles) | `/slate/` | Busy professionals and developers | A Raw-Slate Insight |
-  | Build Logs (Product Case Studies) | `/lab/` | Engineers, founders, recruiters | A Product Build Deep-Dive |
+  | Build Logs (Case Studies & Playbooks) | `/lab/` | Engineers, founders, recruiters | A Product Build Deep-Dive |
 
   Names, stamps, blurbs and SEO text live in `assets/tarang-series.json`.
 - **Featured card** (All only): the newest post in its series' look, with the
@@ -272,7 +278,7 @@ different readers. The nav link stays "Blogs" so visitors know what's behind it.
    |---|---|---|
    | `# Title` | yes | First heading becomes the title. It's removed from the body |
    | `Subtitle:` | no | Shown under the title. Without it, the text after the title's first comma is the subtitle |
-   | `Tags:` | no | Comma-separated. Any of `AI`, `Project Management`, `Technical`, `Governance` become the blog topic filter and card chips. Every tag drives Continue reading and the cross-links (except `AI` and `Technical`, too broad to pair on) |
+   | `Tags:` | no | Comma-separated. Any of `AI`, `Strategy`, `Consulting`, `Marketing`, `Management`, `Technical`, `Governance` become the blog topic filter and card chips. Every tag drives Continue reading and the cross-links (except `AI` and `Technical`, too broad to pair on) |
    | `Series:` | no | `Tarang Tales`, `Surabhi's Slate` or `Build Logs`. Sets the URL folder, the look, the stamp and the cross-links. Without it the post lives at `/posts/<slug>/` with the plain look |
    | `Card:` | no | An image file in the post folder (e.g. `architecture.svg`) shown on the blog card instead of the cover. Link previews still use `cover.png`. Kṛṣṇa Uvāca uses it so its Lab card shows the system architecture |
    | `Story:` | no | Tarang Tales only. The story behind the concept, e.g. `🏔️ The Mountain Quest · Hanuman`. Shown on the blog card between the concept title and the `Subtitle:` line, which for Tales is a one-line glimpse of the story. `Summary:` then says what the reader learns |
@@ -296,6 +302,17 @@ For Word files, use the Heading 1 style for the title and put `Tags:`,
 the document. `Subtitle:` only works in Markdown.
 
 ---
+
+### Image generation
+
+Covers and in-post scenes use Google Gemini (`gemini-2.5-flash-image`, about 4 rupees an image, prepaid credit). Put `GEMINI_API_KEY` in the gitignored `.env`.
+
+```
+node scripts/make-cover.mjs <slug> "<scene prompt>" "<NAMEPLATE TEXT>" [--keep]
+node scripts/gen-image-gemini.mjs <out.png> "<prompt>" [--ref a.png] [--aspect 16:9] [--no-style]
+```
+
+`make-cover.mjs` writes `blog/<slug>/cover.png` (1200x627) and `cover.webp` (800x418); `--keep` keeps `cover-raw.png`. Diagrams are hand-written SVG in the style of `docs/diagram-style-example.svg` and cost nothing; Gemini is not used for text. Details and prompt rules are in `docs/tarang-tales-guide.md` section 11. Old images stay in git history; overwrite in place.
 
 ## 5. The build step
 
@@ -529,3 +546,4 @@ Highlights only. `git log` has every commit.
 | `00887d6` to `415bd3c` | AI Lab product framing, Elara live link, renamed project posts |
 | `f226013` | Structured data: 20+ years, AI product management |
 | `114d28d` to `bb16078` | VP-level homepage rewrite: new resume, section reorder, tech badges, card row grid |
+| (Nov 2026) | Gemini image flow, restyled diagrams, topic and Build Logs naming updated |

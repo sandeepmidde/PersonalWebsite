@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-  <rect width="400" height="420" rx="18" fill="#FFF7E6" stroke="#1F1147" stroke-width="4"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" font-family="Segoe UI, Helvetica, Arial, sans-serif"><defs><linearGradient id="bgw" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3D6"/><stop offset="1" stop-color="#FFE3B0"/></linearGradient><filter id="shw" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1F1147" flood-opacity=".25"/></filter></defs>
+  <rect width="400" height="420" rx="18" fill="url(#bgw)" stroke="#1F1147" stroke-width="4"/>
   <text x="24" y="40" fill="#D97706" font-size="13" font-weight="700" letter-spacing="1.5">ONE LOAD, MANY STONES</text>
   <!-- boat with elephant -->
-  <rect x="24" y="58" width="352" height="148" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
+  <rect filter="url(#shw)" x="24" y="58" width="352" height="148" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
   <path d="M60,170 L340,170 L310,196 L90,196 Z" fill="#B45309" stroke="#1F1147" stroke-width="2"/>
   <line x1="80" y1="182" x2="320" y2="182" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="6 4"/>
   <g fill="#7C3AED" stroke="#1F1147" stroke-width="2">
@@ -16,7 +16,7 @@
   <path d="M193,214 L200,226 L207,214" fill="none" stroke="#1F1147" stroke-width="2"/>
   <line x1="200" y1="208" x2="200" y2="224" stroke="#1F1147" stroke-width="2"/>
   <!-- boat with stones -->
-  <rect x="24" y="234" width="352" height="160" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
+  <rect filter="url(#shw)" x="24" y="234" width="352" height="160" rx="12" fill="#FFFFFF" stroke="#1F1147" stroke-width="1.5"/>
   <path d="M60,330 L340,330 L310,356 L90,356 Z" fill="#B45309" stroke="#1F1147" stroke-width="2"/>
   <line x1="80" y1="342" x2="320" y2="342" stroke="#DB2777" stroke-width="2.5" stroke-dasharray="6 4"/>
   <g fill="#D97706" stroke="#1F1147" stroke-width="1.5">

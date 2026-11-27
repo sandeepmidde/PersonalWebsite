@@ -26,3 +26,7 @@ node_modules/
 /tales/
 /slate/
 /lab/
+
+# Local secrets (API keys)
+.env
+.env.*
