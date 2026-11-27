@@ -122,4 +122,4 @@ On your first day, you would not guess. You would open the handbook.
 
 Make the AI do the same. Fetch the facts first, then answer.
 
-> First find the herb. Then heal.
+> Let an AI find the right facts first, then answer from them.

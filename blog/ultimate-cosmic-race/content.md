@@ -121,4 +121,4 @@ You did not search every shelf for the mango pickle book. You read the signs.
 
 Group what is similar, and search only where the answer can be.
 
-> Don't fly past every star. Find what stands for them.
+> A big search gets fast when it checks a few stand-ins instead of every item.

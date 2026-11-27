@@ -131,4 +131,4 @@ You did not need the whole Ramayana to answer one question. You needed the right
 
 Give the AI the right page, not the whole book.
 
-> The window is small. Fill it with what matters.
+> An AI can hold only so much at once. Give it the right part, not the whole book.

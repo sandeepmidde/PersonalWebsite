@@ -232,7 +232,7 @@ different readers. The nav link stays "Blogs" so visitors know what's behind it.
     headers, formal callouts.
 - **Series mark:** series name (links to its page) and signature stamp above
   the title. The back link reads the series name.
-- **Same idea, other shapes:** after the article, the closest post from each
+- **More on this topic:** after the article, the closest post from each
   other series, matched on topic tags (tags every post has, like "AI", don't
   count). The Build Log link is styled as the call to action. Example: a
   RAG tale links to the RAG note in the Slate and to Kṛṣṇa Uvāca in the Lab.

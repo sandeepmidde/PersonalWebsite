@@ -119,4 +119,4 @@ The teacher did not mark faster. She split the pile.
 
 When a job is too big for one machine, cut it into pieces and share them out.
 
-> When the load is too heavy to lift, split it into stones.
+> When a job is too big for one machine, split it across many and add up the results.

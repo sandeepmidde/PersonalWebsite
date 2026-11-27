@@ -156,4 +156,4 @@ Your assistant booked the wrong ticket because you said too little.
 
 Say enough, never let your rules clash, and always leave room for "I don't know".
 
-> Clear rules that never clash, and a safe way to say "I don't know".
+> Give an AI clear rules that do not clash, and let it say "I don't know" when it is unsure.

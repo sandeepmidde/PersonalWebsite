@@ -117,4 +117,4 @@ The 42% looked perfect. One look at the report would have caught it.
 
 Never let a polished answer skip the check.
 
-> The more perfect it looks, the more carefully you check it.
+> An AI answer can sound sure and still be wrong. Check it before you trust it.

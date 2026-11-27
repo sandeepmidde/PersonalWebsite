@@ -107,4 +107,4 @@ You practised sums until you knew them. You looked up facts in the book.
 
 Train the AI in what stays the same. Let it look up what changes.
 
-> Train the skills that never change. Look up the facts that always do.
+> Teach an AI the skills that stay the same. Let it look up the facts that keep changing.

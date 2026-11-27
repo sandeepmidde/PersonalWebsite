@@ -128,4 +128,4 @@ The old help page read your words. It needed to understand you.
 
 Search by what people mean, not by the words they happen to type.
 
-> Look past the words. Aim at the meaning.
+> Good search finds what you mean, not just the words you typed.

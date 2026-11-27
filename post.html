@@ -426,8 +426,8 @@
             <div class="prose" id="postBody"></div>
 
             <section class="across" id="across" aria-labelledby="acrossTitle" hidden>
-              <p class="block-label" id="acrossTitle">Same idea, other shapes</p>
-              <p class="across-lead">Tarang tells each idea more than one way. Pick the shape that suits you.</p>
+              <p class="block-label" id="acrossTitle">More on this topic</p>
+              <p class="across-lead">Posts from the other Tarang series that share a theme with this one.</p>
               <div class="across-list" id="acrossList"></div>
             </section>
 
@@ -785,7 +785,7 @@
       }).catch(() => {});
     }
 
-    // ---- Same idea, other shapes: the closest post in each other Tarang series ----
+    // ---- More on this topic: the closest post in each other Tarang series ----
     // Matches on topic tags, ignoring tags every post has (like "AI"), so a RAG story
     // links to the RAG note and to the product where RAG shipped.
     function buildAcross(post, posts) {
