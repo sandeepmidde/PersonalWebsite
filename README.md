@@ -80,7 +80,6 @@ Design rule: **`/blog` is the only post content you edit.** Everything in
 ├── _redirects               # Serves themed-executive.html at /. Sends README, raw post sources,
 │                            # build files and the old theme pages to / (see section 10)
 ├── themed-executive.html    # THE HOMEPAGE. Edit only this file for homepage changes
-├── themed-*.html            # Older theme variants and themed-compare.html (noindex, unlisted)
 ├── index-backup.html        # Previous homepage, kept for reference (noindex)
 ├── blog.html                # Tarang hub, served at /blog. The build copies it to /tales/, /slate/, /lab/
 ├── post.html                # Template the build copies for every post
