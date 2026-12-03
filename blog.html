@@ -223,9 +223,9 @@
     .intro-slate h2 { color: #0F172A; }
     .intro-slate p { color: #475569; }
     .intro-slate .stamp { font-family: var(--ff-display); font-weight: 700; border-radius: 999px; color: #0369A1; background: #E0F2FE; border: 1px solid #BAE6FD; }
-    .intro-lab { border-top: 3px solid #0B1F44; border-radius: 6px; }
+    .intro-lab { border-top: 3px solid #0B1F44; border-radius: var(--r-lg); }
     .intro-lab h2 { color: #0B1F44; }
-    .intro-lab .stamp { color: #fff; background: #0B1F44; border-radius: 2px; }
+    .intro-lab .stamp { color: #fff; background: #0B1F44; border-radius: 100px; }
 
     /* ============ SERIES CARDS: each series has its own card look ============ */
     /* Dual badges: the format stamp (left, brand colour) and topic chips (right, flat and muted) */
@@ -284,9 +284,9 @@
     /* Build Logs: sharp, geometric, stark tag, topics on their own line below it */
     .card-lab .card-meta { flex-direction: column; align-items: flex-start; }
     .card-lab .topic-chips { justify-content: flex-start; }
-    :is(.post-card, .featured).card-lab { border-radius: 6px; border-top: 3px solid #0B1F44; }
+    :is(.post-card, .featured).card-lab { border-radius: var(--r-lg); border-top: 3px solid #0B1F44; }
     .card-lab .cover { border-radius: 0; }
-    .card-lab .card-tag { background: #ECFDF5; color: #047857; border-radius: 2px; font-family: var(--ff-mono); font-weight: 500; letter-spacing: 0.14em; }
+    .card-lab .card-tag { background: #ECFDF5; color: #047857; border-radius: 100px; font-family: var(--ff-mono); font-weight: 500; letter-spacing: 0.14em; }
     :is(.post-card, .featured).card-lab :is(h2, h3) { color: #0B1F44; }
 
     /* Featured card: the latest post, in its series' look, with the series stamp */
