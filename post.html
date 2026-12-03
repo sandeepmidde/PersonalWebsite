@@ -34,7 +34,7 @@
       --display-weight: 500; --num-weight: 500; --display-tracking: -0.03em;
 
       --bg: #FFFFFF; --bg-alt: #F7F8FA; --surface: #FFFFFF; --surface-2: #F7F8FA;
-      --border: #E4E7EE; --line: rgba(15,23,42,0.08);
+      --border: #E4E7EE; --line: rgba(46,42,71,0.08);
       --text: #2E2A47; --text-2: #4A4663; --text-3: #5E5A78; --text-4: #5E5A78;
       --accent: #2B2D42; --accent-hover: #1B1D2E; --on-accent: #FFFFFF;
       --accent-text: #5A4A8C; --accent-soft: #F4F1F9; --accent-line: #D5C6E0;
@@ -44,12 +44,12 @@
       --hero-dot: rgba(138,90,176,0.14);
 
       --band-bg: #2E2A47; --foot-bg: #2E2A47;
-      --band-text: #F8FAFC; --band-text-2: #CBD5E1; --band-muted: #94A3B8;
+      --band-text: #F7F8FA; --band-text-2: #D5D3E0; --band-muted: #9A97B0;
       --band-border: rgba(148,163,184,0.18); --band-surface: rgba(255,255,255,0.04); --band-accent: #C9B3F5;
 
       --nav-bg: rgba(255,255,255,0.86); --nav-border: #E4E7EE; --nav-text: #4A4663; --nav-strong: #2E2A47;
-      --shadow-sm: 0 1px 2px rgba(15,23,42,0.04), 0 1px 6px rgba(15,23,42,0.04);
-      --shadow-lg: 0 16px 36px -14px rgba(15,23,42,0.18);
+      --shadow-sm: 0 1px 2px rgba(46,42,71,0.04), 0 1px 6px rgba(46,42,71,0.04);
+      --shadow-lg: 0 16px 36px -14px rgba(46,42,71,0.18);
       --ease: cubic-bezier(0.4, 0, 0.2, 1);
       --r-sm: 8px; --r-md: 14px; --r-lg: 18px;
     }
@@ -151,7 +151,7 @@
     .vfig.seen { opacity: 1; transform: none; }
     .vzoom { display: block; width: 100%; padding: 0; border: 1px solid var(--border); border-radius: var(--r-md); overflow: hidden; background: var(--bg-alt); box-shadow: var(--shadow-sm); cursor: zoom-in; position: relative; }
     .vzoom img { width: 100%; }
-    .vzoom .vzoom-hint { position: absolute; right: 8px; bottom: 8px; width: 28px; height: 28px; border-radius: 50%; background: rgba(15,23,42,0.72); color: #fff; font-size: 0.7rem; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.2s; }
+    .vzoom .vzoom-hint { position: absolute; right: 8px; bottom: 8px; width: 28px; height: 28px; border-radius: 50%; background: rgba(46,42,71,0.72); color: #fff; font-size: 0.7rem; display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.2s; }
     .vzoom:hover .vzoom-hint, .vzoom:focus-visible .vzoom-hint { opacity: 1; }
     @media (min-width: 1181px) { .prose .in-track { display: none; } }
     .prose .aside-only { display: none; }   /* figures that only add value beside the text */
@@ -159,7 +159,7 @@
     .prose img.inline-fig { max-width: min(100%, 520px); cursor: zoom-in; }   /* "inline" images: kept in the text, smaller, click to enlarge */
 
     .lightbox { border: none; padding: 0; background: transparent; max-width: 92vw; max-height: 92vh; margin: auto; cursor: zoom-out; overflow: visible; }
-    .lightbox::backdrop { background: rgba(11,17,32,0.82); }
+    .lightbox::backdrop { background: rgba(46,42,71,0.82); }
     .lightbox img { width: min(92vw, 1000px, calc(92vh * var(--ratio, 1))); height: auto; border-radius: var(--r-md); }
 
     /* ============ PROSE ============ */
@@ -215,11 +215,11 @@
     .across-item.cta .across-title { color: var(--band-text); }
     .across-item.cta .across-icon { background: rgba(96,165,250,0.15); color: var(--band-accent); }
     .across-item.cta > i { color: var(--band-accent); }
-    .across-item.cta:hover { background: #1E293B; }
+    .across-item.cta:hover { background: #2E2A47; }
 
     /* Copy button on code blocks */
     .code-wrap { position: relative; }
-    .code-copy { position: absolute; top: 8px; right: 8px; font-family: var(--ff-body); font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(148,163,184,0.35); background: rgba(15,23,42,0.6); color: #E4E7EE; cursor: pointer; opacity: 0.75; transition: opacity 0.2s; }
+    .code-copy { position: absolute; top: 8px; right: 8px; font-family: var(--ff-body); font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(148,163,184,0.35); background: rgba(46,42,71,0.6); color: #E4E7EE; cursor: pointer; opacity: 0.75; transition: opacity 0.2s; }
     .code-wrap:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 
     /* ============ ENGAGE ROW ============ */
