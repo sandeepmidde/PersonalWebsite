@@ -7,11 +7,11 @@
        (exact markup matters, see writePostPage in scripts/build-posts.mjs). -->
 <title id="pageTitle">Writing · Sandeep Midde</title>
 <meta name="description" content="Articles by Sandeep Midde on platform modernization, delivery leadership, and applied AI." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%232563EB' text-anchor='middle'%3ESM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E2A47'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%232563EB' text-anchor='middle'%3ESM%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Baloo+2:wght@700;800&family=Caveat:wght@600;700&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
 <!--
@@ -28,10 +28,10 @@
   <style>
     :root {
       /* Same tokens as themed-executive.html */
-      --ff-display: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --ff-body: 'Inter', system-ui, sans-serif;
-      --ff-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --display-weight: 700; --num-weight: 800; --display-tracking: -0.03em;
+      --ff-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --ff-body: 'Hanken Grotesk', system-ui, sans-serif;
+      --ff-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --display-weight: 500; --num-weight: 500; --display-tracking: -0.03em;
 
       --bg: #FFFFFF; --bg-alt: #F7F8FA; --surface: #FFFFFF; --surface-2: #F7F8FA;
       --border: #E4E7EE; --line: rgba(15,23,42,0.08);
@@ -363,6 +363,8 @@
        natural left edge, since narrow columns justify into wide gaps. */
     p, .prose li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
     @media (max-width: 640px) { p, .prose li { text-align: left; } }
+      /* Fraunces is lighter than the old sans: keep headings at a refined weight */
+    :is(h1, h2, h3, h4, .logo, .post-title) { font-weight: 600; }
   </style>
 </head>
 <body>

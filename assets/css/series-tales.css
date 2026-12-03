@@ -7,7 +7,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap');
 
 body.series-tales {
-  --ff-display: 'Baloo 2', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --ff-display: 'Baloo 2', 'Fraunces', Georgia, serif;
   --ink: #1F1147;                 /* comic outline colour */
   --saffron: #F59E0B; --pink: #EC4899; --violet: #7C3AED; --sun: #FDE68A;
   --bg: #FFF8EC; --bg-alt: #FFF1D6;

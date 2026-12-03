@@ -6,15 +6,15 @@
    ========================================================================== */
 
 body.series-lab {
-  --navy: #0B1F44;
-  --bg: #FFFFFF; --bg-alt: #F3F6FA;
-  --accent: #1D4ED8; --accent-text: #1D4ED8; --accent-soft: #EEF3FD; --accent-line: #C7D7F8; --kicker: #1E40AF;
+  --navy: #2B2D42;
+  --bg: #FFFFFF; --bg-alt: #F7F8FA;
+  --accent: #5A4A8C; --accent-text: #5A4A8C; --accent-soft: #F4F1F9; --accent-line: #D5C6E0; --kicker: #5A4A8C;
   --hero-bg: #FFFFFF;
   background: var(--bg);
 }
 
 /* Header: a document cover with a classification-style stamp */
-.series-lab .post-head { background: linear-gradient(180deg, #F6F8FC 0%, #FFFFFF 100%); border-top: 4px solid var(--navy); border-bottom: 1px solid var(--border); }
+.series-lab .post-head { background: linear-gradient(180deg, #F7F8FA 0%, #FFFFFF 100%); border-top: 4px solid var(--navy); border-bottom: 1px solid var(--border); }
 .series-lab .post-head::before { opacity: 0.5; }
 .series-lab .post-title { color: var(--navy); font-size: clamp(1.9rem, 3.6vw, 2.35rem); letter-spacing: -0.03em; }
 .series-lab .series-name { background: var(--navy); color: #fff; border-radius: 4px; }
@@ -43,8 +43,8 @@ body.series-lab {
 /* Tables as clear matrices */
 .series-lab .table-wrap { border-radius: 6px; box-shadow: none; }
 .series-lab .prose th { background: var(--navy); color: #fff; border-bottom: none; }
-.series-lab .prose tbody tr:nth-child(even) td { background: #F7F9FC; }
+.series-lab .prose tbody tr:nth-child(even) td { background: #F7F8FA; }
 
 /* Quiet, precise figures */
-.series-lab .vzoom, .series-lab .prose img, .series-lab .post-cover { border-radius: 6px; box-shadow: none; border-color: #D6DEEA; }
-.series-lab .prose pre { border-radius: 6px; border: 1px solid #1E293B; }
+.series-lab .vzoom, .series-lab .prose img, .series-lab .post-cover { border-radius: 6px; box-shadow: none; border-color: #E4E7EE; }
+.series-lab .prose pre { border-radius: 6px; border: 1px solid #2E2A47; }

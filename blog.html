@@ -16,11 +16,11 @@
   <meta property="og:url" content="https://sandeepmidde.com/blog">
   <meta property="og:image" content="https://sandeepmidde.com/assets/img/og-sandeep-midde.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F172A'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%232563EB' text-anchor='middle'%3ESM%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232E2A47'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='26' font-weight='700' fill='%232563EB' text-anchor='middle'%3ESM%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Baloo+2:wght@700;800&family=Caveat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=Baloo+2:wght@700;800&family=Caveat:wght@600;700&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
 <!--
@@ -72,10 +72,10 @@
   <style>
     :root {
       /* Same tokens as themed-executive.html */
-      --ff-display: 'Plus Jakarta Sans', system-ui, sans-serif;
-      --ff-body: 'Inter', system-ui, sans-serif;
-      --ff-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      --display-weight: 700; --num-weight: 800; --display-tracking: -0.03em;
+      --ff-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+      --ff-body: 'Hanken Grotesk', system-ui, sans-serif;
+      --ff-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      --display-weight: 500; --num-weight: 500; --display-tracking: -0.03em;
 
       --bg: #FFFFFF; --bg-alt: #F7F8FA; --surface: #FFFFFF; --surface-2: #F7F8FA;
       --border: #E4E7EE; --line: rgba(15,23,42,0.08); --dot: rgba(15,23,42,0.07);
@@ -198,8 +198,8 @@
     .channel[aria-pressed="true"] .channel-count { background: rgba(255,255,255,0.2); color: #fff; }
     .channel-all[aria-pressed="true"] { background: var(--text); }
     .channel-tales[aria-pressed="true"] { background: radial-gradient(rgba(255,255,255,0.22) 1.2px, transparent 1.3px) 0 0 / 10px 10px, linear-gradient(120deg, #9E7A2E, #EC4899 60%, #8A5AB0); }
-    .channel-slate[aria-pressed="true"] { background: linear-gradient(120deg, #4A4663, #0369A1); }
-    .channel-lab[aria-pressed="true"] { background: linear-gradient(135deg, #0B1F44, #1E3A8A); }
+    .channel-slate[aria-pressed="true"] { background: linear-gradient(120deg, #4A4663, #5A4A8C); }
+    .channel-lab[aria-pressed="true"] { background: linear-gradient(135deg, #2B2D42, #1E3A8A); }
 
     /* Tier 2: topic filter, quieter than the format toggle */
     .topics { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 6px 1.75rem; }
@@ -222,10 +222,10 @@
     .intro-slate { background: #F1F5F9; border-color: #E4E7EE; }
     .intro-slate h2 { color: #2E2A47; }
     .intro-slate p { color: #4A4663; }
-    .intro-slate .stamp { font-family: var(--ff-display); font-weight: 700; border-radius: 999px; color: #0369A1; background: #E0F2FE; border: 1px solid #BAE6FD; }
-    .intro-lab { border-top: 3px solid #0B1F44; border-radius: var(--r-lg); }
-    .intro-lab h2 { color: #0B1F44; }
-    .intro-lab .stamp { color: #fff; background: #0B1F44; border-radius: 100px; }
+    .intro-slate .stamp { font-family: var(--ff-display); font-weight: 700; border-radius: 999px; color: #5A4A8C; background: #F4F1F9; border: 1px solid #D5C6E0; }
+    .intro-lab { border-top: 3px solid #2B2D42; border-radius: var(--r-lg); }
+    .intro-lab h2 { color: #2B2D42; }
+    .intro-lab .stamp { color: #fff; background: #2B2D42; border-radius: 100px; }
 
     /* ============ SERIES CARDS: each series has its own card look ============ */
     /* Dual badges: the format stamp (left, brand colour) and topic chips (right, flat and muted) */
@@ -251,7 +251,7 @@
     /* Surabhi's Slate: clean, light cards in soft slate blue-grey, the note's own image on top */
     :is(.post-card, .featured).card-slate { background: #FFFFFF; border: 1px solid #E4E7EE; color: #2E2A47; }
     :is(.post-card, .featured).card-slate:hover { border-color: #94A3B8; box-shadow: 0 14px 32px -12px rgba(15,23,42,0.18); }
-    .card-slate .card-tag { background: #E0F2FE; color: #0369A1; border: 1px solid #BAE6FD; font-weight: 700; letter-spacing: 0.06em; }
+    .card-slate .card-tag { background: #F4F1F9; color: #5A4A8C; border: 1px solid #D5C6E0; font-weight: 700; letter-spacing: 0.06em; }
     .card-slate .topic-chip { background: #F1F5F9; color: #4A4663; }
     :is(.post-card, .featured).card-slate :is(h2, h3) { color: #2E2A47; }
     .card-slate .post-tagline { color: #4A4663; }
@@ -260,7 +260,7 @@
     .featured.card-slate p.excerpt { color: #4A4663; }
     .card-slate .card-foot { border-top-color: #F1F5F9; }
     .card-slate .meta { color: #5E5A78; }
-    .card-slate .read-link { color: #0369A1; }
+    .card-slate .read-link { color: #5A4A8C; }
     .card-slate .read-link i, .card-slate:hover .read-link { color: #0284C7; }
     /* Slate image: shown whole on a soft slate panel */
     .card-slate .cover { background: #F1F5F9; border-bottom: 1px solid #E4E7EE; }
@@ -284,10 +284,10 @@
     /* Build Logs: sharp, geometric, stark tag, topics on their own line below it */
     .card-lab .card-meta { flex-direction: column; align-items: flex-start; }
     .card-lab .topic-chips { justify-content: flex-start; }
-    :is(.post-card, .featured).card-lab { border-radius: var(--r-lg); border-top: 3px solid #0B1F44; }
+    :is(.post-card, .featured).card-lab { border-radius: var(--r-lg); border-top: 3px solid #2B2D42; }
     .card-lab .cover { border-radius: 0; }
-    .card-lab .card-tag { background: #ECFDF5; color: #047857; border-radius: 100px; font-family: var(--ff-mono); font-weight: 500; letter-spacing: 0.14em; }
-    :is(.post-card, .featured).card-lab :is(h2, h3) { color: #0B1F44; }
+    .card-lab .card-tag { background: #F4F1F9; color: #5A4A8C; border-radius: 100px; font-family: var(--ff-mono); font-weight: 500; letter-spacing: 0.14em; }
+    :is(.post-card, .featured).card-lab :is(h2, h3) { color: #2B2D42; }
 
     /* Featured card: the latest post, in its series' look, with the series stamp */
     .featured.card-tales .cover { margin: 14px; height: calc(100% - 28px); }
@@ -412,6 +412,8 @@
     .post-tagline { text-align: left; }   /* a subtitle, not body text */
     p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
     @media (max-width: 640px) { p { text-align: left; } }
+      /* Fraunces is lighter than the old sans: keep headings at a refined weight */
+    :is(h1, h2, h3, h4, .logo, .post-title) { font-weight: 600; }
   </style>
 </head>
 <body>
