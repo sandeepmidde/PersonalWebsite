@@ -33,21 +33,21 @@
       --ff-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       --display-weight: 700; --num-weight: 800; --display-tracking: -0.03em;
 
-      --bg: #F8F9FA; --bg-alt: #EEF2F7; --surface: #FFFFFF; --surface-2: #F4F6F9;
-      --border: #E2E8F0; --line: rgba(15,23,42,0.08);
-      --text: #0F172A; --text-2: #334155; --text-3: #64748B; --text-4: #5B677A;
-      --accent: #2563EB; --accent-hover: #1D4ED8; --on-accent: #FFFFFF;
-      --accent-text: #2563EB; --accent-soft: #EAF1FE; --accent-line: #BFD3FB;
-      --result: #059669; --kicker: #1D4ED8;
+      --bg: #FFFFFF; --bg-alt: #F7F8FA; --surface: #FFFFFF; --surface-2: #F7F8FA;
+      --border: #E4E7EE; --line: rgba(15,23,42,0.08);
+      --text: #2E2A47; --text-2: #4A4663; --text-3: #5E5A78; --text-4: #5E5A78;
+      --accent: #2B2D42; --accent-hover: #1B1D2E; --on-accent: #FFFFFF;
+      --accent-text: #5A4A8C; --accent-soft: #F4F1F9; --accent-line: #D5C6E0;
+      --result: #059669; --kicker: #5A4A8C;
 
-      --hero-bg: linear-gradient(180deg, #FFFFFF 0%, #F1F5FB 100%);
-      --hero-dot: rgba(37,99,235,0.14);
+      --hero-bg: linear-gradient(180deg, #FFFFFF 0%, #F7F8FA 100%);
+      --hero-dot: rgba(138,90,176,0.14);
 
-      --band-bg: #0F172A; --foot-bg: #0B1120;
+      --band-bg: #2E2A47; --foot-bg: #2E2A47;
       --band-text: #F8FAFC; --band-text-2: #CBD5E1; --band-muted: #94A3B8;
-      --band-border: rgba(148,163,184,0.18); --band-surface: rgba(255,255,255,0.04); --band-accent: #60A5FA;
+      --band-border: rgba(148,163,184,0.18); --band-surface: rgba(255,255,255,0.04); --band-accent: #C9B3F5;
 
-      --nav-bg: rgba(255,255,255,0.86); --nav-border: #E2E8F0; --nav-text: #475569; --nav-strong: #0F172A;
+      --nav-bg: rgba(255,255,255,0.86); --nav-border: #E4E7EE; --nav-text: #4A4663; --nav-strong: #2E2A47;
       --shadow-sm: 0 1px 2px rgba(15,23,42,0.04), 0 1px 6px rgba(15,23,42,0.04);
       --shadow-lg: 0 16px 36px -14px rgba(15,23,42,0.18);
       --ease: cubic-bezier(0.4, 0, 0.2, 1);
@@ -100,23 +100,23 @@
     /* Header: one metadata row (back link, topics, date, read time), then a full-width title block */
     .head-inner { width: 100%; text-align: center; }   /* header block is centred on the page */
     .head-back { text-align: left; margin-bottom: 0.9rem; }   /* back link pinned to the top-left of the container */
-    .back-link { display: inline-flex; align-items: center; gap: 7px; font-family: var(--ff-body); font-size: 0.875rem; font-weight: 500; color: #475569; transition: color 0.2s; }
+    .back-link { display: inline-flex; align-items: center; gap: 7px; font-family: var(--ff-body); font-size: 0.875rem; font-weight: 500; color: #4A4663; transition: color 0.2s; }
     .back-link i { font-size: 0.7rem; transition: transform 0.2s; }
     .back-link:hover { color: var(--accent-text); }
     .back-link:hover i { transform: translateX(-3px); }
     .pills { display: flex; flex-wrap: wrap; gap: 6px; }
     .pill { font-family: var(--ff-body); font-size: 0.68rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; padding: 3px 10px; background: var(--accent-soft); color: var(--accent-text); border-radius: 100px; }
     a.pill:hover { background: var(--accent); color: var(--on-accent); }
-    .post-meta-line { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 0.5rem; font-family: var(--ff-mono); font-size: 0.75rem; color: #64748B; }
+    .post-meta-line { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 0.5rem; font-family: var(--ff-mono); font-size: 0.75rem; color: #5E5A78; }
     .post-meta-line i { font-size: 0.7rem; margin-right: 4px; }
-    .post-title { font-family: var(--ff-display); font-size: 1.875rem; font-weight: 800; color: #0F172A; line-height: 1.25; letter-spacing: -0.025em; }
+    .post-title { font-family: var(--ff-display); font-size: 1.875rem; font-weight: 800; color: #2E2A47; line-height: 1.25; letter-spacing: -0.025em; }
     /* Tarang series mark above the title: series link + signature stamp. Neutral here,
        each assets/css/series-<key>.css gives it that series' look */
     .series-mark { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin-bottom: 0.9rem; }
     .series-name { display: inline-flex; align-items: center; gap: 7px; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 5px 12px; border-radius: 100px; background: var(--accent-soft); color: var(--accent-text); }
     .series-name i { font-size: 0.72rem; }
     .series-stamp { font-family: var(--ff-mono); font-size: 0.7rem; letter-spacing: 0.04em; color: var(--text-3); }
-    .post-subtitle { font-size: 1.125rem; font-weight: 500; color: #64748B; line-height: 1.5; margin: 0.5rem 0 0; text-align: center; }
+    .post-subtitle { font-size: 1.125rem; font-weight: 500; color: #5E5A78; line-height: 1.5; margin: 0.5rem 0 0; text-align: center; }
     .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
     .byline { display: flex; align-items: center; gap: 12px; }
     .byline img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; object-position: center top; border: 2px solid var(--surface); box-shadow: 0 0 0 1px var(--border); background: var(--bg-alt); }
@@ -219,7 +219,7 @@
 
     /* Copy button on code blocks */
     .code-wrap { position: relative; }
-    .code-copy { position: absolute; top: 8px; right: 8px; font-family: var(--ff-body); font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(148,163,184,0.35); background: rgba(15,23,42,0.6); color: #E2E8F0; cursor: pointer; opacity: 0.75; transition: opacity 0.2s; }
+    .code-copy { position: absolute; top: 8px; right: 8px; font-family: var(--ff-body); font-size: 0.72rem; font-weight: 600; padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(148,163,184,0.35); background: rgba(15,23,42,0.6); color: #E4E7EE; cursor: pointer; opacity: 0.75; transition: opacity 0.2s; }
     .code-wrap:hover .code-copy, .code-copy:focus-visible { opacity: 1; }
 
     /* ============ ENGAGE ROW ============ */

@@ -77,21 +77,21 @@
       --ff-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       --display-weight: 700; --num-weight: 800; --display-tracking: -0.03em;
 
-      --bg: #F8F9FA; --bg-alt: #EEF2F7; --surface: #FFFFFF; --surface-2: #F4F6F9;
-      --border: #E2E8F0; --line: rgba(15,23,42,0.08); --dot: rgba(15,23,42,0.07);
-      --text: #0F172A; --text-2: #334155; --text-3: #64748B; --text-4: #5B677A;
-      --accent: #2563EB; --accent-hover: #1D4ED8; --on-accent: #FFFFFF;
-      --accent-text: #2563EB; --accent-soft: #EAF1FE; --accent-line: #BFD3FB;
-      --result: #059669; --kicker: #1D4ED8;
+      --bg: #FFFFFF; --bg-alt: #F7F8FA; --surface: #FFFFFF; --surface-2: #F7F8FA;
+      --border: #E4E7EE; --line: rgba(15,23,42,0.08); --dot: rgba(15,23,42,0.07);
+      --text: #2E2A47; --text-2: #4A4663; --text-3: #5E5A78; --text-4: #5E5A78;
+      --accent: #2B2D42; --accent-hover: #1B1D2E; --on-accent: #FFFFFF;
+      --accent-text: #5A4A8C; --accent-soft: #F4F1F9; --accent-line: #D5C6E0;
+      --result: #059669; --kicker: #5A4A8C;
 
-      --hero-bg: linear-gradient(180deg, #FFFFFF 0%, #F1F5FB 100%);
-      --hero-dot: rgba(37,99,235,0.14);
+      --hero-bg: linear-gradient(180deg, #FFFFFF 0%, #F7F8FA 100%);
+      --hero-dot: rgba(138,90,176,0.14);
 
-      --band-bg: #0F172A; --foot-bg: #0B1120;
+      --band-bg: #2E2A47; --foot-bg: #2E2A47;
       --band-text: #F8FAFC; --band-text-2: #CBD5E1; --band-muted: #94A3B8;
-      --band-border: rgba(148,163,184,0.18); --band-surface: rgba(255,255,255,0.04); --band-accent: #60A5FA;
+      --band-border: rgba(148,163,184,0.18); --band-surface: rgba(255,255,255,0.04); --band-accent: #C9B3F5;
 
-      --nav-bg: rgba(255,255,255,0.86); --nav-border: #E2E8F0; --nav-text: #475569; --nav-strong: #0F172A;
+      --nav-bg: rgba(255,255,255,0.86); --nav-border: #E4E7EE; --nav-text: #4A4663; --nav-strong: #2E2A47;
       --shadow-sm: 0 1px 2px rgba(15,23,42,0.04), 0 1px 6px rgba(15,23,42,0.04);
       --shadow-lg: 0 16px 36px -14px rgba(15,23,42,0.18);
       --ease: cubic-bezier(0.4, 0, 0.2, 1);
@@ -166,7 +166,7 @@
     /* ============ TARANG HERO ============ */
     .tarang-title {
       font-family: var(--ff-display); font-size: clamp(3.2rem, 9vw, 5.6rem); font-weight: 800; line-height: 1; letter-spacing: -0.045em;
-      background: linear-gradient(100deg, #1D4ED8 0%, #7C3AED 45%, #DB2777 75%, #F59E0B 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
+      background: linear-gradient(100deg, #5A4A8C 0%, #8A5AB0 45%, #C2603F 75%, #9E7A2E 100%); -webkit-background-clip: text; background-clip: text; color: transparent;
       padding-bottom: 0.08em; display: block; width: fit-content;
     }
     /* The wave under the name: Tarang means wave */
@@ -197,8 +197,8 @@
     .channel[aria-pressed="true"] .channel-kind { color: rgba(255,255,255,0.82); }
     .channel[aria-pressed="true"] .channel-count { background: rgba(255,255,255,0.2); color: #fff; }
     .channel-all[aria-pressed="true"] { background: var(--text); }
-    .channel-tales[aria-pressed="true"] { background: radial-gradient(rgba(255,255,255,0.22) 1.2px, transparent 1.3px) 0 0 / 10px 10px, linear-gradient(120deg, #F59E0B, #EC4899 60%, #7C3AED); }
-    .channel-slate[aria-pressed="true"] { background: linear-gradient(120deg, #475569, #0369A1); }
+    .channel-tales[aria-pressed="true"] { background: radial-gradient(rgba(255,255,255,0.22) 1.2px, transparent 1.3px) 0 0 / 10px 10px, linear-gradient(120deg, #9E7A2E, #EC4899 60%, #8A5AB0); }
+    .channel-slate[aria-pressed="true"] { background: linear-gradient(120deg, #4A4663, #0369A1); }
     .channel-lab[aria-pressed="true"] { background: linear-gradient(135deg, #0B1F44, #1E3A8A); }
 
     /* Tier 2: topic filter, quieter than the format toggle */
@@ -218,10 +218,10 @@
     .channel-intro .stamp { font-family: var(--ff-mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 10px; border-radius: 6px; }
     .intro-tales { background: #FFF7E6; border-color: #F3D9A4; }
     .intro-tales h2 { font-family: 'Baloo 2', var(--ff-display); color: #1F1147; }
-    .intro-tales .stamp { color: #fff; background: #DB2777; transform: rotate(-2deg); }
-    .intro-slate { background: #F1F5F9; border-color: #E2E8F0; }
-    .intro-slate h2 { color: #0F172A; }
-    .intro-slate p { color: #475569; }
+    .intro-tales .stamp { color: #fff; background: #C2603F; transform: rotate(-2deg); }
+    .intro-slate { background: #F1F5F9; border-color: #E4E7EE; }
+    .intro-slate h2 { color: #2E2A47; }
+    .intro-slate p { color: #4A4663; }
     .intro-slate .stamp { font-family: var(--ff-display); font-weight: 700; border-radius: 999px; color: #0369A1; background: #E0F2FE; border: 1px solid #BAE6FD; }
     .intro-lab { border-top: 3px solid #0B1F44; border-radius: var(--r-lg); }
     .intro-lab h2 { color: #0B1F44; }
@@ -234,7 +234,7 @@
     .card-meta-topics .topic-chips { justify-content: flex-start; }
     .card-tag { display: inline-flex; align-items: center; gap: 6px; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 10px; border-radius: 100px; border: 1.5px solid currentColor; }
     .topic-chips { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
-    .topic-chip { font-size: 0.66rem; font-weight: 600; color: #475569; background: #EEF1F5; padding: 3px 8px; border-radius: 100px; white-space: nowrap; }
+    .topic-chip { font-size: 0.66rem; font-weight: 600; color: #4A4663; background: #EEF1F5; padding: 3px 8px; border-radius: 100px; white-space: nowrap; }
 
     /* Tarang Tales: warm parchment, framed comic-panel art, bold coloured stamp */
     :is(.post-card, .featured).card-tales { background: #FFF7E6; border-color: #F1D9A8; }
@@ -249,37 +249,37 @@
     .card-tales .card-foot { border-top-color: #F1D9A8; }
 
     /* Surabhi's Slate: clean, light cards in soft slate blue-grey, the note's own image on top */
-    :is(.post-card, .featured).card-slate { background: #FFFFFF; border: 1px solid #E2E8F0; color: #0F172A; }
+    :is(.post-card, .featured).card-slate { background: #FFFFFF; border: 1px solid #E4E7EE; color: #2E2A47; }
     :is(.post-card, .featured).card-slate:hover { border-color: #94A3B8; box-shadow: 0 14px 32px -12px rgba(15,23,42,0.18); }
     .card-slate .card-tag { background: #E0F2FE; color: #0369A1; border: 1px solid #BAE6FD; font-weight: 700; letter-spacing: 0.06em; }
-    .card-slate .topic-chip { background: #F1F5F9; color: #475569; }
-    :is(.post-card, .featured).card-slate :is(h2, h3) { color: #0F172A; }
-    .card-slate .post-tagline { color: #475569; }
+    .card-slate .topic-chip { background: #F1F5F9; color: #4A4663; }
+    :is(.post-card, .featured).card-slate :is(h2, h3) { color: #2E2A47; }
+    .card-slate .post-tagline { color: #4A4663; }
     .post-card.card-slate p.excerpt { display: none; }
     .post-card.card-slate .card-foot { margin-top: auto; }
-    .featured.card-slate p.excerpt { color: #475569; }
+    .featured.card-slate p.excerpt { color: #4A4663; }
     .card-slate .card-foot { border-top-color: #F1F5F9; }
-    .card-slate .meta { color: #64748B; }
+    .card-slate .meta { color: #5E5A78; }
     .card-slate .read-link { color: #0369A1; }
     .card-slate .read-link i, .card-slate:hover .read-link { color: #0284C7; }
     /* Slate image: shown whole on a soft slate panel */
-    .card-slate .cover { background: #F1F5F9; border-bottom: 1px solid #E2E8F0; }
+    .card-slate .cover { background: #F1F5F9; border-bottom: 1px solid #E4E7EE; }
     .card-slate .cover img { object-fit: contain; padding: 10px; }
     .card-slate .cover .cover-fallback { display: none; }
-    .featured.card-slate .cover { border-bottom: none; border-right: 1px solid #E2E8F0; }
+    .featured.card-slate .cover { border-bottom: none; border-right: 1px solid #E4E7EE; }
     /* A note without an image: its title on a plain slate panel */
     .scratch {
       aspect-ratio: 1200 / 627; padding: 1rem 1.2rem; position: relative; overflow: hidden;
       display: flex; flex-direction: column; justify-content: flex-end;
-      background: linear-gradient(135deg, #F1F5F9, #E2E8F0); border-bottom: 1px solid #E2E8F0; color: #0F172A;
+      background: linear-gradient(135deg, #F1F5F9, #E4E7EE); border-bottom: 1px solid #E4E7EE; color: #2E2A47;
     }
     .scratch .doodle, .scratch .tape { display: none; }
-    .scratch .when { position: absolute; top: 0.8rem; left: 1.2rem; font-size: 0.68rem; color: #64748B; }
-    .scratch .scrawl { font-family: var(--ff-display); font-weight: 800; font-size: 1.25rem; line-height: 1.2; color: #0F172A; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .scratch .scrawl-line { font-size: 0.9rem; line-height: 1.35; color: #475569; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+    .scratch .when { position: absolute; top: 0.8rem; left: 1.2rem; font-size: 0.68rem; color: #5E5A78; }
+    .scratch .scrawl { font-family: var(--ff-display); font-weight: 800; font-size: 1.25rem; line-height: 1.2; color: #2E2A47; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .scratch .scrawl-line { font-size: 0.9rem; line-height: 1.35; color: #4A4663; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
     .featured.card-slate .scratch { aspect-ratio: auto; height: 100%; min-height: 280px; }
     /* A chosen card image (Card: line), usually a diagram, shown whole on a dark field */
-    .cover img.card-art { object-fit: contain; background: #0B1120; padding: 4px; }
+    .cover img.card-art { object-fit: contain; background: #2E2A47; padding: 4px; }
 
     /* Build Logs: sharp, geometric, stark tag, topics on their own line below it */
     .card-lab .card-meta { flex-direction: column; align-items: flex-start; }
@@ -442,7 +442,7 @@
         <p class="section-label">The Tarang Project</p>
         <h1 class="tarang-title">Tarang</h1>
         <svg class="tarang-wave" viewBox="0 0 320 22" aria-hidden="true" focusable="false">
-          <defs><linearGradient id="waveGrad" x1="0" x2="1"><stop offset="0" stop-color="#1D4ED8"/><stop offset="0.5" stop-color="#7C3AED"/><stop offset="1" stop-color="#F59E0B"/></linearGradient></defs>
+          <defs><linearGradient id="waveGrad" x1="0" x2="1"><stop offset="0" stop-color="#5A4A8C"/><stop offset="0.5" stop-color="#8A5AB0"/><stop offset="1" stop-color="#9E7A2E"/></linearGradient></defs>
           <path d="M0 11 q10 -9 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
           <path d="M0 13 q10 -6 20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0 t20 0"/>
         </svg>
@@ -579,7 +579,7 @@
     // Hand-drawn "read, try, note" sketch on every Slate card. Doubled strokes give the sketchy look.
     const DOODLE = `
           <svg class="doodle" viewBox="0 0 232 64" aria-hidden="true">
-            <g fill="none" stroke="#334155" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <g fill="none" stroke="#4A4663" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
               <path d="M6 14 Q5 6 13 6 L58 5 Q66 6 66 14 L67 42 Q66 50 58 50 L14 51 Q6 50 6 42 Z"/>
               <path d="M8 12 Q8 8 14 8 L57 7 Q64 8 64 15 L65 41 Q64 48 57 49 L14 49 Q8 49 8 42 Z" stroke-opacity="0.4"/>
               <path d="M71 28 Q84 25 95 28"/><path d="M89 23 L96 28 L89 33"/>
@@ -587,7 +587,7 @@
               <path d="M102 12 Q102 8 108 8 L149 7 Q156 8 156 15 L157 41 Q156 48 149 49 L108 49 Q102 49 102 42 Z" stroke-opacity="0.4"/>
               <path d="M163 28 Q175 25 185 28"/><path d="M179 23 L186 28 L179 33"/>
               <path d="M208 6 C222 6 229 16 228 28 C227 41 217 50 206 49 C194 48 188 39 189 28 C190 16 198 7 211 8"/>
-              <path d="M193 54 Q210 60 228 52" stroke="#F59E0B" stroke-width="2.4"/>
+              <path d="M193 54 Q210 60 228 52" stroke="#9E7A2E" stroke-width="2.4"/>
             </g>
             <g font-family="Caveat, cursive" font-weight="700" font-size="17" fill="#1F2937" text-anchor="middle">
               <text x="36" y="34">read</text><text x="129" y="34">try</text><text x="208" y="34">note</text>
