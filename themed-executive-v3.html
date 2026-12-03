@@ -1002,6 +1002,51 @@
     /* contact / dark footer tiles */
     footer, .site-footer { border-radius: 0; }
     .site-nav .nav-cta { padding: 9px 22px; }
+    /* ===== GOOGLE-STYLE: floating pill nav, sliding carousels with an expanding active card ===== */
+    .rail-btn { position: absolute; top: 50%; z-index: 6; width: 48px; height: 48px; margin-top: -24px; border-radius: 50%; border: 1px solid rgba(24,26,31,0.08); background: #fff; color: #181A1F; cursor: pointer; display: none; align-items: center; justify-content: center; box-shadow: 0 10px 26px -10px rgba(60,50,100,0.35); transition: opacity .25s, transform .25s, box-shadow .25s; }
+    .rail-btn:hover { transform: scale(1.06); box-shadow: 0 14px 30px -10px rgba(120,90,170,0.5); }
+    .rail-btn:disabled { opacity: 0; pointer-events: none; }
+    .rail-btn:focus-visible { outline: 2px solid #8A5AB0; outline-offset: 3px; }
+    .rail-dots { display: none; justify-content: center; gap: 10px; margin-top: 20px; }
+    .rail-dots button { width: 9px; height: 9px; padding: 0; border-radius: 50%; border: 1.5px solid #6B6F80; background: transparent; cursor: pointer; transition: all .25s; }
+    .rail-dots button[aria-current="true"] { background: #181A1F; border-color: #181A1F; width: 22px; border-radius: 999px; }
+    @media (min-width: 769px) {
+      .rail-btn { display: flex; } .rail-dots { display: flex; }
+      /* Achievements: three cards at a time, a fourth peeking, slide sideways */
+      .impact-grid { display: flex; overflow-x: auto; gap: 1.5rem; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 8px 4px 26px; margin: 0 -4px; scroll-behavior: smooth; }
+      .impact-grid::-webkit-scrollbar { display: none; }
+      .impact-card { flex: 0 0 calc((100% - 3rem) / 3.18); scroll-snap-align: start; opacity: 1; transform: none; }
+      .rail { position: relative; } .rail .rail-prev { left: -18px; } .rail .rail-next { right: -18px; }
+      /* Projects: one wide active card (image left, text right), neighbours shrink to image tiles either side */
+      .proj-stage { position: relative; width: 100vw; margin-left: calc(50% - 50vw); overflow: hidden; padding: 14px 0 22px; }
+      .proj-stage .proj-grid { display: flex; gap: 18px; width: max-content; margin: 0; padding: 0; overflow: visible; transform: translateX(var(--tx, 0)); transition: transform .65s var(--ease); touch-action: pan-y; }
+      .proj-stage .proj-card { flex: none; width: var(--iw, 210px); height: 480px; display: block; position: relative; overflow: hidden; border-radius: 30px; cursor: pointer; opacity: 1; transform: none; transition: width .65s var(--ease), box-shadow .3s; background: #fff; }
+      .proj-stage .proj-card.is-active { width: var(--aw, 880px); cursor: default; box-shadow: var(--soft-shadow-hover); }
+      .proj-stage .proj-card:not(.is-active):hover { box-shadow: var(--soft-shadow-hover); }
+      .proj-stage .proj-card:hover { transform: none; }
+      .proj-stage .proj-cover { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; aspect-ratio: auto; border: 0; border-radius: 0; transition: width .65s var(--ease); }
+      .proj-stage .proj-card.is-active .proj-cover { width: 44%; }
+      .proj-stage .proj-cover img { width: 100%; height: 100%; object-fit: cover; }
+      .proj-stage .proj-card:not(.is-active) .proj-cover img { filter: saturate(0.92) brightness(0.97); }
+      .proj-stage .proj-body { position: absolute; left: 44%; right: 0; top: 0; bottom: 0; padding: 2rem 2.2rem 1.8rem; display: flex; flex-direction: column; justify-content: center; overflow: auto; scrollbar-width: none; opacity: 0; visibility: hidden; transition: opacity .2s, visibility 0s .2s; }
+      .proj-stage .proj-card.is-active .proj-body { opacity: 1; visibility: visible; transition: opacity .45s .28s, visibility 0s 0s; }
+      .proj-stage .proj-card h3 { font-size: 1.45rem; }
+      .proj-stage .proj-card p { flex: none; }
+      .proj-stage .proj-links { margin-top: 1.2rem; }
+      .proj-stage .rail-prev { left: 28px; } .proj-stage .rail-next { right: 28px; }
+      .proj-stage + .rail-dots { margin-top: 4px; }
+      /* floating pill nav, like Google's sticky section pill */
+      .site-nav { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; border: none; top: 12px; pointer-events: none; }
+      .site-nav.scrolled { box-shadow: none; border-color: transparent; }
+      .site-nav .nav-inner { pointer-events: auto; width: fit-content; max-width: calc(100% - 32px); margin: 0 auto; padding: 7px 8px 7px 26px; gap: 2.2rem; border-radius: 999px; background: rgba(255,255,255,0.82); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); border: 1px solid rgba(24,26,31,0.06); box-shadow: 0 16px 40px -22px rgba(90,70,140,0.4), 0 2px 8px -4px rgba(24,26,31,0.08); }
+      .nav-links { gap: 0.15rem; }
+      .nav-links a:not(.nav-cta) { padding: 8px 14px; border-radius: 999px; transition: background .2s, color .2s; }
+      .nav-links a:not(.nav-cta):hover { background: #F3F0F8; }
+      .nav-links a.active:not(.nav-cta) { background: #ECE6F5; color: #181A1F; }
+      .nav-links .nav-cta { margin-left: 0.5rem; }
+    }
+    @media (min-width: 769px) and (max-width: 900px) { .site-nav .nav-inner { width: auto; margin: 0 16px; } }
+    @media (prefers-reduced-motion: reduce) { .proj-stage .proj-grid, .proj-stage .proj-card, .proj-stage .proj-cover { transition: none; } }
 </style>
 </head>
 <body>
@@ -1660,5 +1705,67 @@
       new IntersectionObserver(function (es, o) { if (es[0].isIntersecting && !seen) { seen = true; play(); o.disconnect(); } }, { threshold: 0.5 }).observe(flow);
     })();
   </script>
+<script>
+(function () {
+  var mq = window.matchMedia('(min-width: 769px)');
+  function btn(cls, dir) { var b = document.createElement('button'); b.type = 'button'; b.className = 'rail-btn ' + cls; b.setAttribute('aria-label', dir < 0 ? 'Previous' : 'Next'); b.innerHTML = '<i class="fas fa-chevron-' + (dir < 0 ? 'left' : 'right') + '" aria-hidden="true"></i>'; return b; }
+  function dotsEl(n, label, go) { var d = document.createElement('div'); d.className = 'rail-dots'; for (var i = 0; i < n; i++) (function (i) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', label + ' ' + (i + 1)); b.addEventListener('click', function () { go(i); }); d.appendChild(b); })(i); return d; }
+
+  /* ---- Projects: expanding-card carousel ---- */
+  var grid = document.querySelector('#ai .proj-grid');
+  if (grid) {
+    var cards = Array.prototype.slice.call(grid.querySelectorAll('.proj-card'));
+    var stage = document.createElement('div'); stage.className = 'proj-stage'; stage.setAttribute('role', 'region'); stage.setAttribute('aria-roledescription', 'carousel'); stage.setAttribute('aria-label', 'Applied AI projects'); stage.tabIndex = 0;
+    grid.parentNode.insertBefore(stage, grid); stage.appendChild(grid);
+    var prev = btn('rail-prev', -1), next = btn('rail-next', 1); stage.appendChild(prev); stage.appendChild(next);
+    var cur = 0;
+    var dots = dotsEl(cards.length, 'Show project', function (i) { go(i); }); stage.parentNode.insertBefore(dots, stage.nextSibling);
+    function go(i) { cur = Math.max(0, Math.min(cards.length - 1, i)); layout(); }
+    function layout() {
+      var on = mq.matches;
+      cards.forEach(function (c, i) {
+        var body = c.querySelector('.proj-body'), act = on && i === cur;
+        c.classList.toggle('is-active', act);
+        if (on && !act) { c.setAttribute('role', 'button'); c.tabIndex = 0; c.setAttribute('aria-label', 'Show ' + (c.querySelector('h3') || {}).textContent); if (body) body.inert = true; }
+        else { c.removeAttribute('role'); c.removeAttribute('aria-label'); c.removeAttribute('tabindex'); if (body) body.inert = false; }
+      });
+      if (!on) { grid.style.removeProperty('--tx'); return; }
+      var vw = stage.clientWidth, aw = Math.max(620, Math.min(900, vw * 0.66)), iw = Math.max(170, Math.min(230, vw * 0.16)), gap = 18;
+      stage.style.setProperty('--aw', aw + 'px'); stage.style.setProperty('--iw', iw + 'px');
+      grid.style.setProperty('--tx', (vw / 2 - (cur * (iw + gap) + aw / 2)) + 'px');
+      prev.disabled = cur === 0; next.disabled = cur === cards.length - 1;
+      Array.prototype.forEach.call(dots.children, function (d, i) { d.setAttribute('aria-current', i === cur ? 'true' : 'false'); });
+    }
+    prev.addEventListener('click', function () { go(cur - 1); });
+    next.addEventListener('click', function () { go(cur + 1); });
+    cards.forEach(function (c, i) {
+      c.addEventListener('click', function (e) { if (mq.matches && i !== cur) { e.preventDefault(); go(i); } });
+      c.addEventListener('keydown', function (e) { if (mq.matches && i !== cur && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); go(i); } });
+    });
+    stage.addEventListener('keydown', function (e) { if (e.target !== stage) return; if (e.key === 'ArrowRight') go(cur + 1); if (e.key === 'ArrowLeft') go(cur - 1); });
+    var x0 = null;
+    stage.addEventListener('pointerdown', function (e) { x0 = e.clientX; });
+    stage.addEventListener('pointerup', function (e) { if (x0 === null) return; var dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 60) go(cur + (dx < 0 ? 1 : -1)); });
+    window.addEventListener('resize', layout); mq.addEventListener('change', layout);
+    layout();
+  }
+
+  /* ---- Achievements: sideways carousel, three at a time ---- */
+  var ig = document.querySelector('#impact .impact-grid');
+  if (ig) {
+    var wrap = document.createElement('div'); wrap.className = 'rail'; ig.parentNode.insertBefore(wrap, ig); wrap.appendChild(ig);
+    var p2 = btn('rail-prev', -1), n2 = btn('rail-next', 1); wrap.appendChild(p2); wrap.appendChild(n2);
+    var items = ig.querySelectorAll('.impact-card');
+    function perView() { var c = items[0]; return Math.max(1, Math.floor(ig.clientWidth / (c.offsetWidth + 24))); }
+    function pages() { return Math.ceil(items.length / perView()); }
+    var d2 = document.createElement('div'); d2.className = 'rail-dots'; wrap.parentNode.insertBefore(d2, wrap.nextSibling);
+    function build() { d2.innerHTML = ''; for (var i = 0; i < pages(); i++) (function (i) { var b = document.createElement('button'); b.type = 'button'; b.setAttribute('aria-label', 'Show achievements page ' + (i + 1)); b.addEventListener('click', function () { var c = items[0]; ig.scrollTo({ left: i * perView() * (c.offsetWidth + 24), behavior: 'smooth' }); }); d2.appendChild(b); })(i); upd(); }
+    function upd() { var max = ig.scrollWidth - ig.clientWidth; p2.disabled = ig.scrollLeft < 4; n2.disabled = ig.scrollLeft > max - 4; var c = items[0], page = Math.round(ig.scrollLeft / (perView() * (c.offsetWidth + 24))); Array.prototype.forEach.call(d2.children, function (d, i) { d.setAttribute('aria-current', i === Math.min(page, d2.children.length - 1) ? 'true' : 'false'); }); }
+    function step(dir) { var c = items[0]; ig.scrollBy({ left: dir * perView() * (c.offsetWidth + 24), behavior: 'smooth' }); }
+    p2.addEventListener('click', function () { step(-1); }); n2.addEventListener('click', function () { step(1); });
+    ig.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', build); build();
+  }
+})();
+</script>
 </body>
 </html>
